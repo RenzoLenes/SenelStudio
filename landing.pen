@@ -271,6 +271,171 @@
                   "fill": "#FFFFFF",
                   "width": 2,
                   "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "FHlIB",
+                  "x": 60,
+                  "y": 50,
+                  "name": "d1",
+                  "opacity": 0.7,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "yd6tj",
+                  "x": 140,
+                  "y": 110,
+                  "name": "d2",
+                  "opacity": 0.6,
+                  "fill": "#FFFFFF",
+                  "width": 1,
+                  "height": 1
+                },
+                {
+                  "type": "ellipse",
+                  "id": "eS1Pi",
+                  "x": 230,
+                  "y": 45,
+                  "name": "d3",
+                  "opacity": 0.5,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "U2yN7",
+                  "x": 300,
+                  "y": 110,
+                  "name": "d4",
+                  "opacity": 0.6,
+                  "fill": "#FFFFFF",
+                  "width": 1,
+                  "height": 1
+                },
+                {
+                  "type": "ellipse",
+                  "id": "EWvuX",
+                  "x": 50,
+                  "y": 300,
+                  "name": "d5",
+                  "opacity": 0.4,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "JnfSa",
+                  "x": 240,
+                  "y": 340,
+                  "name": "d6",
+                  "opacity": 0.8,
+                  "fill": "#A8C6FF",
+                  "width": 3,
+                  "height": 3
+                },
+                {
+                  "type": "ellipse",
+                  "id": "cfZLc",
+                  "x": 1160,
+                  "y": 60,
+                  "name": "d7",
+                  "opacity": 0.5,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "OXsSw",
+                  "x": 1240,
+                  "y": 120,
+                  "name": "d8",
+                  "opacity": 0.6,
+                  "fill": "#FFFFFF",
+                  "width": 1,
+                  "height": 1
+                },
+                {
+                  "type": "ellipse",
+                  "id": "u5HnR",
+                  "x": 1330,
+                  "y": 60,
+                  "name": "d9",
+                  "opacity": 0.6,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "cvBoL",
+                  "x": 1400,
+                  "y": 150,
+                  "name": "d10",
+                  "opacity": 0.55,
+                  "fill": "#FFFFFF",
+                  "width": 1,
+                  "height": 1
+                },
+                {
+                  "type": "ellipse",
+                  "id": "e22yn",
+                  "x": 1080,
+                  "y": 350,
+                  "name": "d11",
+                  "opacity": 0.75,
+                  "fill": "#A8C6FF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "96A41",
+                  "x": 1320,
+                  "y": 320,
+                  "name": "d12",
+                  "opacity": 0.5,
+                  "fill": "#FFFFFF",
+                  "width": 1,
+                  "height": 1
+                },
+                {
+                  "type": "ellipse",
+                  "id": "a0q41",
+                  "x": 780,
+                  "y": 50,
+                  "name": "d13",
+                  "opacity": 0.45,
+                  "fill": "#FFFFFF",
+                  "width": 1,
+                  "height": 1
+                },
+                {
+                  "type": "ellipse",
+                  "id": "ioe1C",
+                  "x": 620,
+                  "y": 370,
+                  "name": "d14",
+                  "opacity": 0.55,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "ue1vO",
+                  "x": 820,
+                  "y": 380,
+                  "name": "d15",
+                  "opacity": 0.5,
+                  "fill": "#FFFFFF",
+                  "width": 1,
+                  "height": 1
                 }
               ]
             },
@@ -787,6 +952,74 @@
               },
               "width": 180,
               "height": 70
+            },
+            {
+              "type": "rectangle",
+              "id": "K348C",
+              "layoutPosition": "absolute",
+              "x": 0,
+              "y": 0,
+              "name": "Vignette",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "rotation": 0,
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#00000000",
+                    "position": 0
+                  },
+                  {
+                    "color": "#00000000",
+                    "position": 0.75
+                  },
+                  {
+                    "color": "#03051066",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 1440,
+              "height": 1065
+            },
+            {
+              "type": "rectangle",
+              "id": "xA7my",
+              "layoutPosition": "absolute",
+              "x": 320,
+              "y": 80,
+              "name": "DotMatrix",
+              "opacity": 0.7,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "hero-dot-matrix-v2.png",
+                "mode": "fit"
+              },
+              "width": 800,
+              "height": 360
+            },
+            {
+              "type": "rectangle",
+              "id": "E15FA",
+              "layoutPosition": "absolute",
+              "x": 0,
+              "y": 0,
+              "name": "NoiseOverlay",
+              "opacity": 0.1,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "hero-noise.png",
+                "mode": "fill"
+              },
+              "width": 1440,
+              "height": 1065
             }
           ]
         },
@@ -3131,6 +3364,7 @@
                       "lineHeight": 1.02,
                       "fontFamily": "Fraunces",
                       "fontSize": 64,
+                      "fontWeight": "normal",
                       "letterSpacing": -1.8
                     },
                     {
@@ -3141,6 +3375,7 @@
                       "lineHeight": 1.02,
                       "fontFamily": "Fraunces",
                       "fontSize": 64,
+                      "fontWeight": "normal",
                       "letterSpacing": -1.8
                     }
                   ]
@@ -3167,7 +3402,8 @@
                       "content": "SenelStudio usa IA para automatizar procesos manuales y ayudar a tu empresa a crecer más rápido y más inteligente.",
                       "lineHeight": 1.6,
                       "fontFamily": "Manrope",
-                      "fontSize": 14
+                      "fontSize": 14,
+                      "fontWeight": "normal"
                     }
                   ]
                 }
@@ -3232,6 +3468,7 @@
                       "lineHeight": 1.1,
                       "fontFamily": "Fraunces",
                       "fontSize": 26,
+                      "fontWeight": "normal",
                       "letterSpacing": -0.8
                     },
                     {
@@ -3242,6 +3479,7 @@
                       "lineHeight": 1.1,
                       "fontFamily": "Fraunces",
                       "fontSize": 26,
+                      "fontWeight": "normal",
                       "letterSpacing": -0.8
                     },
                     {
@@ -3259,7 +3497,8 @@
                       "content": "Transformamos datos crudos en insights accionables. Paneles, reportes automáticos, KPIs en vivo.",
                       "lineHeight": 1.55,
                       "fontFamily": "Manrope",
-                      "fontSize": 13
+                      "fontSize": 13,
+                      "fontWeight": "normal"
                     }
                   ]
                 },
@@ -3314,6 +3553,7 @@
                       "lineHeight": 1.1,
                       "fontFamily": "Fraunces",
                       "fontSize": 26,
+                      "fontWeight": "normal",
                       "letterSpacing": -0.8
                     },
                     {
@@ -3324,6 +3564,7 @@
                       "lineHeight": 1.1,
                       "fontFamily": "Fraunces",
                       "fontSize": 26,
+                      "fontWeight": "normal",
                       "letterSpacing": -0.8
                     },
                     {
@@ -3341,7 +3582,8 @@
                       "content": "Lee, clasifica y extrae datos de PDFs, correos o imágenes automáticamente. Cuenta Clara es uno de ellos.",
                       "lineHeight": 1.55,
                       "fontFamily": "Manrope",
-                      "fontSize": 13
+                      "fontSize": 13,
+                      "fontWeight": "normal"
                     }
                   ]
                 },
@@ -3418,6 +3660,7 @@
                       "lineHeight": 1.1,
                       "fontFamily": "Fraunces",
                       "fontSize": 26,
+                      "fontWeight": "normal",
                       "letterSpacing": -0.8
                     },
                     {
@@ -3428,6 +3671,7 @@
                       "lineHeight": 1.1,
                       "fontFamily": "Fraunces",
                       "fontSize": 26,
+                      "fontWeight": "normal",
                       "letterSpacing": -0.8
                     },
                     {
@@ -3445,7 +3689,8 @@
                       "content": "Diseñamos el agente que tu operación específica necesita — no soluciones empaquetadas.",
                       "lineHeight": 1.55,
                       "fontFamily": "Manrope",
-                      "fontSize": 13
+                      "fontSize": 13,
+                      "fontWeight": "normal"
                     }
                   ]
                 },
@@ -3500,6 +3745,7 @@
                       "lineHeight": 1.1,
                       "fontFamily": "Fraunces",
                       "fontSize": 26,
+                      "fontWeight": "normal",
                       "letterSpacing": -0.8
                     },
                     {
@@ -3510,6 +3756,7 @@
                       "lineHeight": 1.1,
                       "fontFamily": "Fraunces",
                       "fontSize": 26,
+                      "fontWeight": "normal",
                       "letterSpacing": -0.8
                     },
                     {
@@ -3527,7 +3774,8 @@
                       "content": "Atención 24/7 entrenada con tu tono, tu producto y tu contexto. Sin respuestas genéricas de ChatGPT.",
                       "lineHeight": 1.55,
                       "fontFamily": "Manrope",
-                      "fontSize": 13
+                      "fontSize": 13,
+                      "fontWeight": "normal"
                     }
                   ]
                 }
@@ -4135,6 +4383,7 @@
                       "lineHeight": 1.02,
                       "fontFamily": "Fraunces",
                       "fontSize": 72,
+                      "fontWeight": "normal",
                       "letterSpacing": -2.2
                     },
                     {
@@ -4152,6 +4401,7 @@
                           "lineHeight": 1.02,
                           "fontFamily": "Fraunces",
                           "fontSize": 72,
+                          "fontWeight": "normal",
                           "letterSpacing": -2.2
                         },
                         {
@@ -4168,6 +4418,7 @@
                               "lineHeight": 1.02,
                               "fontFamily": "Fraunces",
                               "fontSize": 72,
+                              "fontWeight": "normal",
                               "letterSpacing": -2.2,
                               "fontStyle": "italic"
                             },
@@ -4609,7 +4860,8 @@
                       "fill": "#8A8A8A",
                       "content": "Privacidad",
                       "fontFamily": "Manrope",
-                      "fontSize": 12
+                      "fontSize": 12,
+                      "fontWeight": "normal"
                     },
                     {
                       "type": "text",
@@ -4617,7 +4869,8 @@
                       "fill": "#8A8A8A",
                       "content": "Términos",
                       "fontFamily": "Manrope",
-                      "fontSize": 12
+                      "fontSize": 12,
+                      "fontWeight": "normal"
                     },
                     {
                       "type": "text",
@@ -4625,7 +4878,8 @@
                       "fill": "#8A8A8A",
                       "content": "Made in Lima 🇵🇪",
                       "fontFamily": "Manrope",
-                      "fontSize": 12
+                      "fontSize": 12,
+                      "fontWeight": "normal"
                     }
                   ]
                 }
