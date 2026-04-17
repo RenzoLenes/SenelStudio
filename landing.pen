@@ -1,0 +1,4887 @@
+{
+  "version": "2.11",
+  "children": [
+    {
+      "type": "frame",
+      "id": "K7JuS",
+      "x": 0,
+      "y": 0,
+      "name": "SenelStudio — Landing",
+      "clip": true,
+      "width": 1440,
+      "fill": "$bg",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "UPqCQ",
+          "name": "Hero",
+          "clip": true,
+          "width": "fill_container",
+          "fill": {
+            "type": "mesh_gradient",
+            "enabled": true,
+            "columns": 3,
+            "rows": 4,
+            "colors": [
+              "#0A1430",
+              "#101C48",
+              "#0A1430",
+              "#060B20",
+              "#14307A",
+              "#060B20",
+              "#060B18",
+              "#2E6BE6",
+              "#060B18",
+              "#030510",
+              "#0B1F5A",
+              "#030510"
+            ],
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.5,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0.32
+              ],
+              [
+                0.5,
+                0.32
+              ],
+              [
+                1,
+                0.32
+              ],
+              [
+                0,
+                0.66
+              ],
+              [
+                0.5,
+                0.66
+              ],
+              [
+                1,
+                0.66
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0.5,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            120,
+            56,
+            320,
+            56
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "po2qu",
+              "layoutPosition": "absolute",
+              "x": 0,
+              "y": 20,
+              "name": "DotField",
+              "opacity": 0.35,
+              "width": 1440,
+              "height": 400,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "qBjLG",
+                  "x": 120,
+                  "y": 40,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "tMo6l",
+                  "x": 220,
+                  "y": 80,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "dfQlq",
+                  "x": 340,
+                  "y": 30,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "bJZlZ",
+                  "x": 180,
+                  "y": 160,
+                  "fill": "#FFFFFF",
+                  "width": 3,
+                  "height": 3
+                },
+                {
+                  "type": "ellipse",
+                  "id": "nWuRM",
+                  "x": 80,
+                  "y": 220,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "HbaIw",
+                  "x": 260,
+                  "y": 280,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "ZyYcw",
+                  "x": 420,
+                  "y": 120,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "w97YM",
+                  "x": 380,
+                  "y": 240,
+                  "fill": "#FFFFFF",
+                  "width": 3,
+                  "height": 3
+                },
+                {
+                  "type": "ellipse",
+                  "id": "K9S4D",
+                  "x": 1300,
+                  "y": 50,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "UaobT",
+                  "x": 1180,
+                  "y": 90,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "bA5nF",
+                  "x": 1050,
+                  "y": 40,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "JMSfF",
+                  "x": 1260,
+                  "y": 170,
+                  "fill": "#FFFFFF",
+                  "width": 3,
+                  "height": 3
+                },
+                {
+                  "type": "ellipse",
+                  "id": "25VxD",
+                  "x": 1360,
+                  "y": 220,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "yujvF",
+                  "x": 1120,
+                  "y": 260,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "FnAxo",
+                  "x": 1000,
+                  "y": 120,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "PVd9Z",
+                  "x": 1040,
+                  "y": 300,
+                  "fill": "#FFFFFF",
+                  "width": 3,
+                  "height": 3
+                },
+                {
+                  "type": "ellipse",
+                  "id": "zhCiI",
+                  "x": 640,
+                  "y": 30,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                },
+                {
+                  "type": "ellipse",
+                  "id": "kF0n1",
+                  "x": 900,
+                  "y": 40,
+                  "fill": "#FFFFFF",
+                  "width": 2,
+                  "height": 2
+                }
+              ]
+            },
+            {
+              "type": "ellipse",
+              "id": "OF44E",
+              "layoutPosition": "absolute",
+              "x": -680,
+              "y": 260,
+              "name": "AuroraBand",
+              "opacity": 0.9,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "rotation": 0,
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#A8C6FF",
+                    "position": 0
+                  },
+                  {
+                    "color": "#4A7AE8",
+                    "position": 0.08
+                  },
+                  {
+                    "color": "#2E6BE6",
+                    "position": 0.2
+                  },
+                  {
+                    "color": "#1B3A8A",
+                    "position": 0.4
+                  },
+                  {
+                    "color": "#050A20",
+                    "position": 0.65
+                  },
+                  {
+                    "color": "#04091A00",
+                    "position": 0.85
+                  }
+                ],
+                "center": {
+                  "y": 0.55
+                }
+              },
+              "width": 2800,
+              "height": 600,
+              "effect": {
+                "type": "blur",
+                "radius": 60
+              }
+            },
+            {
+              "type": "ellipse",
+              "id": "MhUL4",
+              "layoutPosition": "absolute",
+              "x": 20,
+              "y": 240,
+              "name": "GlowHalo",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "rotation": 0,
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#E8F0FF",
+                    "position": 0
+                  },
+                  {
+                    "color": "#88B4FF",
+                    "position": 0.04
+                  },
+                  {
+                    "color": "#4A7AE8",
+                    "position": 0.1
+                  },
+                  {
+                    "color": "#2E6BE6AA",
+                    "position": 0.22
+                  },
+                  {
+                    "color": "#2E6BE655",
+                    "position": 0.4
+                  },
+                  {
+                    "color": "#2E6BE600",
+                    "position": 0.7
+                  }
+                ],
+                "center": {
+                  "y": 0.55
+                }
+              },
+              "width": 1400,
+              "height": 600,
+              "effect": {
+                "type": "blur",
+                "radius": 55
+              }
+            },
+            {
+              "type": "ellipse",
+              "id": "6YQYD",
+              "layoutPosition": "absolute",
+              "x": -480,
+              "y": 540,
+              "name": "Planet",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "rotation": 0,
+                "size": {
+                  "width": 0.9,
+                  "height": 0.9
+                },
+                "colors": [
+                  {
+                    "color": "#C8D8FF",
+                    "position": 0
+                  },
+                  {
+                    "color": "#5A87EC",
+                    "position": 0.02
+                  },
+                  {
+                    "color": "#2E6BE6",
+                    "position": 0.045
+                  },
+                  {
+                    "color": "#1638A0",
+                    "position": 0.08
+                  },
+                  {
+                    "color": "#0A1840",
+                    "position": 0.14
+                  },
+                  {
+                    "color": "#050A20",
+                    "position": 0.22
+                  },
+                  {
+                    "color": "#010308",
+                    "position": 0.4
+                  }
+                ],
+                "center": {
+                  "y": 0.08
+                }
+              },
+              "width": 2400,
+              "height": 1400,
+              "effect": {
+                "type": "blur",
+                "radius": 22
+              }
+            },
+            {
+              "type": "frame",
+              "id": "4L5MY",
+              "name": "eyebrow",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "dBqKb",
+                  "fill": "$primary",
+                  "width": 32,
+                  "height": 1
+                },
+                {
+                  "type": "text",
+                  "id": "P0b0w",
+                  "fill": "$fg-inverse",
+                  "content": "EST. 2024 — LIMA, PERÚ",
+                  "fontFamily": "Manrope",
+                  "fontSize": 12,
+                  "fontWeight": "500",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "rectangle",
+                  "id": "1z8F7",
+                  "fill": "$primary",
+                  "width": 32,
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Z3HKZ",
+              "name": "headlineWrap",
+              "width": 1100,
+              "layout": "vertical",
+              "gap": 6,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "BTbAL",
+                  "name": "line1",
+                  "fill": "$fg-inverse",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Automatizamos lo que",
+                  "lineHeight": 1,
+                  "textAlign": "center",
+                  "fontFamily": "Fraunces",
+                  "fontSize": 96,
+                  "fontWeight": "normal",
+                  "letterSpacing": -3
+                },
+                {
+                  "type": "frame",
+                  "id": "NCelS",
+                  "name": "line2",
+                  "gap": 20,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "t6c98",
+                      "fill": "$fg-inverse",
+                      "content": "hoy te toma",
+                      "lineHeight": 1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 96,
+                      "fontWeight": "normal",
+                      "letterSpacing": -3
+                    },
+                    {
+                      "type": "frame",
+                      "id": "UQZDz",
+                      "name": "italicWord",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "S6TsV",
+                          "fill": "$primary",
+                          "content": "horas.",
+                          "lineHeight": 1,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 96,
+                          "fontWeight": "normal",
+                          "letterSpacing": -3,
+                          "fontStyle": "italic"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "kJM0I",
+                          "fill": "$primary",
+                          "width": "fill_container",
+                          "height": 4
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "i4CmC",
+              "name": "subcopy",
+              "fill": "#B8C4D8",
+              "textGrowth": "fixed-width",
+              "width": 640,
+              "content": "Somos un estudio peruano que construye software y agentes de IA para empresas que quieren dejar de perder horas en procesos manuales, repetitivos o ineficientes.",
+              "lineHeight": 1.55,
+              "textAlign": "center",
+              "fontFamily": "Manrope",
+              "fontSize": 18,
+              "fontWeight": "normal",
+              "letterSpacing": -0.1
+            },
+            {
+              "type": "frame",
+              "id": "rhlsl",
+              "name": "ctas",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "id": "IpdxV",
+                  "type": "ref",
+                  "ref": "Gjboq",
+                  "name": "cta1"
+                },
+                {
+                  "id": "cAXWu",
+                  "type": "ref",
+                  "ref": "smEi9",
+                  "name": "cta2"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "W3pXn",
+              "name": "heroMeta",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "padding": [
+                24,
+                0,
+                0,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "emNiI",
+                  "name": "metaText",
+                  "fill": "#B8C4D8",
+                  "content": "No vendemos tecnología. Vendemos tiempo ganado.",
+                  "fontFamily": "Fraunces",
+                  "fontSize": 16,
+                  "fontWeight": "normal",
+                  "letterSpacing": -0.1,
+                  "fontStyle": "italic"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "wQDes",
+              "name": "ticks",
+              "width": "fill_container",
+              "padding": [
+                16,
+                56,
+                0,
+                56
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "dfBPD",
+                  "name": "tickLeft",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": "$radius-pill",
+                      "id": "hjA2t",
+                      "fill": "$primary",
+                      "width": 6,
+                      "height": 6
+                    },
+                    {
+                      "type": "text",
+                      "id": "GNq6f",
+                      "fill": "#B8C4D8",
+                      "content": "DISPONIBLES PARA NUEVOS PROYECTOS",
+                      "fontFamily": "Manrope",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "F0EUo",
+                  "fill": "#B8C4D8",
+                  "content": "↓  DESLIZA",
+                  "fontFamily": "Manrope",
+                  "fontSize": 11,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "frame",
+                  "id": "QAOkH",
+                  "name": "tickRight",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "nw1WY",
+                      "fill": "#B8C4D8",
+                      "content": "01 / 06",
+                      "fontFamily": "Manrope",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Y3zIE",
+              "layoutPosition": "absolute",
+              "x": 620,
+              "y": 32,
+              "name": "LinksAbs",
+              "height": 20,
+              "gap": 36,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "afb1U",
+                  "fill": "$fg-inverse",
+                  "content": "Cuenta Clara",
+                  "fontFamily": "Manrope",
+                  "fontSize": 14,
+                  "fontWeight": "500",
+                  "letterSpacing": -0.1
+                },
+                {
+                  "type": "text",
+                  "id": "nmjBv",
+                  "fill": "$fg-inverse",
+                  "content": "Servicios",
+                  "fontFamily": "Manrope",
+                  "fontSize": 14,
+                  "fontWeight": "500",
+                  "letterSpacing": -0.1
+                },
+                {
+                  "type": "text",
+                  "id": "QQysO",
+                  "fill": "$fg-inverse",
+                  "content": "Proceso",
+                  "fontFamily": "Manrope",
+                  "fontSize": 14,
+                  "fontWeight": "500",
+                  "letterSpacing": -0.1
+                },
+                {
+                  "type": "text",
+                  "id": "aeEuA",
+                  "fill": "$fg-inverse",
+                  "content": "Nosotros",
+                  "fontFamily": "Manrope",
+                  "fontSize": 14,
+                  "fontWeight": "500",
+                  "letterSpacing": -0.1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jJkZU",
+              "layoutPosition": "absolute",
+              "x": 1220,
+              "y": 18,
+              "name": "CtaAbs",
+              "width": 164,
+              "height": 44,
+              "fill": "$primary",
+              "cornerRadius": "$radius-pill",
+              "gap": 8,
+              "padding": [
+                0,
+                20
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ljdu9",
+                  "fill": "$fg-inverse",
+                  "content": "Conversemos",
+                  "fontFamily": "Manrope",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "PS4XA",
+                  "width": 14,
+                  "height": 14,
+                  "iconFontName": "arrow-up-right",
+                  "iconFontFamily": "lucide",
+                  "fill": "$fg-inverse"
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "3Z9l3",
+              "layoutPosition": "absolute",
+              "x": 48,
+              "y": 8,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "logo-senelstudio-reverse.png",
+                "mode": "fit"
+              },
+              "width": 180,
+              "height": 70
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "MbzEL",
+          "name": "TrustBar",
+          "width": "fill_container",
+          "fill": "$bg",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": [
+            48,
+            56
+          ],
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "dPnUC",
+              "fill": "$border-subtle",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "gb60x",
+              "name": "trustRow",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 28,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "7idik",
+                  "name": "trustLabel",
+                  "fill": "$fg-muted",
+                  "content": "CONSTRUIMOS PARA EQUIPOS QUE PIERDEN HORAS EN",
+                  "fontFamily": "Manrope",
+                  "fontSize": 11,
+                  "fontWeight": "500",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "frame",
+                  "id": "icxwi",
+                  "name": "trustTags",
+                  "width": "fill_container",
+                  "gap": 40,
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "XSYNe",
+                      "name": "t1",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "FBIJT",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "file-spreadsheet",
+                          "iconFontFamily": "lucide",
+                          "fill": "$fg"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ixUQi",
+                          "fill": "$fg",
+                          "content": "Conciliación bancaria",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "q01tT",
+                      "name": "t2",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "efiZg",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "mail",
+                          "iconFontFamily": "lucide",
+                          "fill": "$fg"
+                        },
+                        {
+                          "type": "text",
+                          "id": "CygxB",
+                          "fill": "$fg",
+                          "content": "Correos repetitivos",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tKfC2",
+                      "name": "t3",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "U6FnJ",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "database",
+                          "iconFontFamily": "lucide",
+                          "fill": "$fg"
+                        },
+                        {
+                          "type": "text",
+                          "id": "oHmvT",
+                          "fill": "$fg",
+                          "content": "Datos en mil Excels",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "1eYHa",
+                      "name": "t4",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "DfWRb",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "clipboard-list",
+                          "iconFontFamily": "lucide",
+                          "fill": "$fg"
+                        },
+                        {
+                          "type": "text",
+                          "id": "YBILH",
+                          "fill": "$fg",
+                          "content": "Reportes manuales",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BSZow",
+                      "name": "t5",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "jzI4q",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "message-square",
+                          "iconFontFamily": "lucide",
+                          "fill": "$fg"
+                        },
+                        {
+                          "type": "text",
+                          "id": "DOJtk",
+                          "fill": "$fg",
+                          "content": "Consultas que nunca paran",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "CQeJF",
+              "fill": "$border-subtle",
+              "width": "fill_container",
+              "height": 1
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "HwI2n",
+          "name": "About",
+          "width": "fill_container",
+          "fill": "$bg",
+          "layout": "vertical",
+          "gap": 64,
+          "padding": [
+            120,
+            56
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "id": "USN1U",
+              "type": "ref",
+              "ref": "EgL77",
+              "name": "aboutLabel",
+              "descendants": {
+                "EQ0hG": {
+                  "content": "02 / SOBRE SENELSTUDIO"
+                }
+              }
+            },
+            {
+              "type": "text",
+              "id": "V0wiL",
+              "name": "aboutHead",
+              "fill": "$fg",
+              "textGrowth": "fixed-width",
+              "width": 900,
+              "content": "Construido en Lima. Pensado para Perú.",
+              "lineHeight": 1.05,
+              "textAlign": "center",
+              "fontFamily": "Fraunces",
+              "fontSize": 64,
+              "fontWeight": "normal",
+              "letterSpacing": -1.8
+            },
+            {
+              "type": "frame",
+              "id": "A8Vyy",
+              "name": "StatsRow",
+              "width": 1200,
+              "height": 288,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "EPGq6",
+                  "name": "s1",
+                  "width": 400,
+                  "height": 260,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    40,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "gv0Kr",
+                      "fill": "$fg",
+                      "content": "2+",
+                      "lineHeight": 1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 96,
+                      "fontWeight": "300",
+                      "letterSpacing": -3
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "XVylk",
+                      "fill": "$primary",
+                      "width": 40,
+                      "height": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "qBLwU",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Años construyendo software y agentes de IA para empresas peruanas.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Manrope",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "Jt6dP",
+                  "name": "div1",
+                  "fill": "$border-subtle",
+                  "width": 1,
+                  "height": 260
+                },
+                {
+                  "type": "frame",
+                  "id": "SzHhs",
+                  "name": "s2",
+                  "width": 398,
+                  "height": 260,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    40
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "RzGla",
+                      "fill": "$fg",
+                      "content": "100%",
+                      "lineHeight": 1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 96,
+                      "fontWeight": "300",
+                      "letterSpacing": -3
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "2jem5",
+                      "fill": "$primary",
+                      "width": 40,
+                      "height": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "veiEJ",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Del código entregado, documentado y tuyo. Sin caja negra.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Manrope",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "j2KWG",
+                  "name": "div2",
+                  "fill": "$border-subtle",
+                  "width": 1,
+                  "height": 260
+                },
+                {
+                  "type": "frame",
+                  "id": "rHyQr",
+                  "name": "s3",
+                  "width": 400,
+                  "height": 260,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    0,
+                    0,
+                    40
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "1sdp1",
+                      "fill": "$fg",
+                      "content": "14 días",
+                      "lineHeight": 1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 96,
+                      "fontWeight": "300",
+                      "letterSpacing": -3
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "lzrQe",
+                      "fill": "$primary",
+                      "width": 40,
+                      "height": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "DaCW8",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Promedio para un prototipo funcional. No slides, producto real.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Manrope",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "oMWaZ",
+              "name": "aboutPara",
+              "fill": "$fg",
+              "textGrowth": "fixed-width",
+              "width": 780,
+              "content": "Somos un estudio pequeño y humano. Dos años construyendo productos propios y soluciones a medida para empresas que quieren dejar de hacer a mano lo que una máquina puede hacer mejor. Sin vendedores, sin jerga técnica: hablas directo con quienes van a escribir el código.",
+              "lineHeight": 1.6,
+              "textAlign": "center",
+              "fontFamily": "Manrope",
+              "fontSize": 17,
+              "fontWeight": "normal",
+              "letterSpacing": -0.1
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "elDfj",
+          "name": "CuentaClara",
+          "clip": true,
+          "width": "fill_container",
+          "fill": "$bg-dark",
+          "layout": "vertical",
+          "gap": 72,
+          "padding": [
+            120,
+            56
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "yBhPA",
+              "name": "ccHead",
+              "width": "fill_container",
+              "gap": 40,
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "6CfTy",
+                  "name": "ccLeft",
+                  "width": 700,
+                  "layout": "vertical",
+                  "gap": 28,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "eZMA8",
+                      "name": "ccLabel",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "ZWUFn",
+                          "fill": "$primary",
+                          "width": 32,
+                          "height": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "RohLG",
+                          "fill": "$fg-inverse",
+                          "content": "03 / NUESTRO PRIMER PRODUCTO",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "500",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "m8PtI",
+                      "name": "ccTitle",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ny0jq",
+                          "fill": "$fg-inverse",
+                          "content": "Cuenta",
+                          "lineHeight": 1,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 72,
+                          "fontWeight": "normal",
+                          "letterSpacing": -2
+                        },
+                        {
+                          "type": "text",
+                          "id": "nchvm",
+                          "fill": "$primary",
+                          "content": "Clara",
+                          "lineHeight": 1,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 72,
+                          "fontWeight": "normal",
+                          "letterSpacing": -2,
+                          "fontStyle": "italic"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "X7p3Z",
+                      "name": "ccSub",
+                      "fill": "$fg-inverse",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Convertí extractos bancarios del BCP y BBVA de PDF a Excel listo para conciliación. Lo que antes tomaba una tarde entera, ahora toma 45 segundos.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Manrope",
+                      "fontSize": 19,
+                      "fontWeight": "normal",
+                      "letterSpacing": -0.1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "48TRq",
+                  "name": "ccRight",
+                  "width": 340,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": [
+                    16,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "rHCsk",
+                      "fill": "#FAFAF7AA",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Hecho para estudios contables y equipos de finanzas que pierden horas en tareas que una máquina puede hacer mejor.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pywgp",
+                      "name": "ccCTA",
+                      "fill": "$primary",
+                      "cornerRadius": "$radius-pill",
+                      "gap": 10,
+                      "padding": [
+                        12,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kLflQ",
+                          "fill": "$fg-inverse",
+                          "content": "Conocer Cuenta Clara",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "T993E",
+                          "width": 14,
+                          "height": 14,
+                          "iconFontName": "arrow-up-right",
+                          "iconFontFamily": "lucide",
+                          "fill": "$fg-inverse"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qNpsN",
+              "name": "PreviewFrame",
+              "width": "fill_container",
+              "gap": 32,
+              "padding": [
+                40,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "arl7x",
+                  "name": "pdfCard",
+                  "width": 360,
+                  "height": 420,
+                  "fill": "#171717",
+                  "cornerRadius": "$radius-lg",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#2A2A2A"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "2JPwr",
+                      "name": "pdfHead",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "5QanE",
+                          "name": "pdfIcon",
+                          "width": 32,
+                          "height": 32,
+                          "fill": "#DC2626",
+                          "cornerRadius": 6,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "uahEL",
+                              "fill": "$fg-inverse",
+                              "content": "PDF",
+                              "fontFamily": "Manrope",
+                              "fontSize": 9,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.5
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VdQo0",
+                          "name": "pdfMeta",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "CiQrL",
+                              "fill": "$fg-inverse",
+                              "content": "Estado_BCP_Mar2026.pdf",
+                              "fontFamily": "Manrope",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "IAKFR",
+                              "fill": "#8A8A8A",
+                              "content": "214 KB  ·  12 páginas",
+                              "fontFamily": "Manrope",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "foXUW",
+                      "fill": "#2A2A2A",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LQH7K",
+                      "name": "pdfBody",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "520QE",
+                          "fill": "#3A3A3A",
+                          "width": 180,
+                          "height": 8
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "bD7vE",
+                          "fill": "#3A3A3A",
+                          "width": 240,
+                          "height": 8
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "7NKyo",
+                          "fill": "#3A3A3A",
+                          "width": 200,
+                          "height": 8
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "rPc9H",
+                          "fill": "#2A2A2A",
+                          "width": "fill_container",
+                          "height": 1
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "bK6Ex",
+                          "fill": "#3A3A3A",
+                          "width": 160,
+                          "height": 8
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "lNtYX",
+                          "fill": "#3A3A3A",
+                          "width": 220,
+                          "height": 8
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "bIQ1Z",
+                          "fill": "#3A3A3A",
+                          "width": 140,
+                          "height": 8
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "XQn6n",
+                          "fill": "#3A3A3A",
+                          "width": 200,
+                          "height": 8
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "QTT12",
+                          "fill": "#2A2A2A",
+                          "width": "fill_container",
+                          "height": 1
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "Hsjvu",
+                          "fill": "#3A3A3A",
+                          "width": 230,
+                          "height": 8
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "4XYOc",
+                          "fill": "#3A3A3A",
+                          "width": 180,
+                          "height": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "O5BgW",
+                          "fill": "#8A8A8A",
+                          "content": "Transacciones en texto plano, sin estructura",
+                          "lineHeight": 1.4,
+                          "fontFamily": "Manrope",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bBgaE",
+                  "name": "arrowFrame",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "L4xLM",
+                      "name": "arrowInner",
+                      "width": 56,
+                      "height": 56,
+                      "fill": "$primary",
+                      "cornerRadius": "$radius-pill",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "zQcXP",
+                          "width": 22,
+                          "height": 22,
+                          "iconFontName": "arrow-right",
+                          "iconFontFamily": "lucide",
+                          "fill": "$fg-inverse"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "OIdfc",
+                      "fill": "#FAFAF7",
+                      "content": "45s",
+                      "fontFamily": "Fraunces",
+                      "fontSize": 20,
+                      "fontWeight": "normal",
+                      "fontStyle": "italic"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "m7pQS",
+                  "name": "xlsCard",
+                  "clip": true,
+                  "width": 460,
+                  "height": 420,
+                  "fill": "#FAFAF7",
+                  "cornerRadius": "$radius-lg",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#2A2A2A"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "i6MLQ",
+                      "name": "xlsHead",
+                      "width": "fill_container",
+                      "fill": "#F2EFE9",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$border-subtle"
+                      },
+                      "gap": 10,
+                      "padding": [
+                        14,
+                        18
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "XtE8Y",
+                          "name": "xlsIcon",
+                          "width": 24,
+                          "height": 24,
+                          "fill": "#1E8A4E",
+                          "cornerRadius": 4,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "EVF5D",
+                              "fill": "$fg-inverse",
+                              "content": "X",
+                              "fontFamily": "Manrope",
+                              "fontSize": 11,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "Kv1y3",
+                          "fill": "$fg",
+                          "content": "Estado_BCP_Mar2026.xlsx",
+                          "fontFamily": "Manrope",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "2qW3c",
+                          "width": "fill_container",
+                          "height": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "dxKgI",
+                          "name": "okBadge",
+                          "fill": "#DFF5E7",
+                          "cornerRadius": "$radius-pill",
+                          "gap": 4,
+                          "padding": [
+                            4,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "etYOr",
+                              "width": 10,
+                              "height": 10,
+                              "iconFontName": "check",
+                              "iconFontFamily": "lucide",
+                              "fill": "#1E8A4E"
+                            },
+                            {
+                              "type": "text",
+                              "id": "9ifXh",
+                              "fill": "#1E8A4E",
+                              "content": "Conciliado",
+                              "fontFamily": "Manrope",
+                              "fontSize": 10,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "poXo9",
+                      "name": "xlsColumns",
+                      "width": "fill_container",
+                      "fill": "#FFFFFF",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$border-subtle"
+                      },
+                      "padding": [
+                        10,
+                        18
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "MISpd",
+                          "name": "col1h",
+                          "width": 80,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "YztMa",
+                              "fill": "#5C5C5C",
+                              "content": "FECHA",
+                              "fontFamily": "Manrope",
+                              "fontSize": 10,
+                              "fontWeight": "600",
+                              "letterSpacing": 1.2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uIykv",
+                          "name": "col2h",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "8QFPy",
+                              "fill": "#5C5C5C",
+                              "content": "DESCRIPCIÓN",
+                              "fontFamily": "Manrope",
+                              "fontSize": 10,
+                              "fontWeight": "600",
+                              "letterSpacing": 1.2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Nt0OD",
+                          "name": "col3h",
+                          "width": 80,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "uXuK3",
+                              "fill": "#5C5C5C",
+                              "content": "CARGO",
+                              "fontFamily": "Manrope",
+                              "fontSize": 10,
+                              "fontWeight": "600",
+                              "letterSpacing": 1.2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Fyicv",
+                          "name": "col4h",
+                          "width": 80,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "NsFWT",
+                              "fill": "#5C5C5C",
+                              "content": "ABONO",
+                              "fontFamily": "Manrope",
+                              "fontSize": 10,
+                              "fontWeight": "600",
+                              "letterSpacing": 1.2
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CLd4b",
+                      "name": "r1",
+                      "width": "fill_container",
+                      "fill": "#FFFFFF",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "#F0EDE7"
+                      },
+                      "padding": [
+                        12,
+                        18
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "69Rbw",
+                          "name": "r1c1",
+                          "width": 80,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "PKULq",
+                              "fill": "$fg",
+                              "content": "03/04/26",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "o2pAG",
+                          "name": "r1c2",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TSU8J",
+                              "fill": "$fg",
+                              "content": "TRF INTERBANK 00143",
+                              "fontFamily": "Manrope",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "njaQp",
+                          "name": "r1c3",
+                          "width": 80,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "gemLH",
+                              "fill": "#8A8A8A",
+                              "content": "—",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "yXZ39",
+                          "name": "r1c4",
+                          "width": 80,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "1kdtz",
+                              "fill": "#1E8A4E",
+                              "content": "S/ 4,820.00",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 11,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "HQM7l",
+                      "name": "r2",
+                      "width": "fill_container",
+                      "fill": "#FAFAF7",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "#F0EDE7"
+                      },
+                      "padding": [
+                        12,
+                        18
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "0ASv0",
+                          "name": "r2c1",
+                          "width": 80,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "5Ghrh",
+                              "fill": "$fg",
+                              "content": "04/04/26",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "bMQHU",
+                          "name": "r2c2",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "EyOWZ",
+                              "fill": "$fg",
+                              "content": "ITF OPERACION MN",
+                              "fontFamily": "Manrope",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Gch4G",
+                          "name": "r2c3",
+                          "width": 80,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "whcl8",
+                              "fill": "#DC2626",
+                              "content": "S/ 18.50",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 11,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ow7or",
+                          "name": "r2c4",
+                          "width": 80,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "xEQ4q",
+                              "fill": "#8A8A8A",
+                              "content": "—",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "m6X2C",
+                      "name": "r3",
+                      "width": "fill_container",
+                      "fill": "#FFFFFF",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "#F0EDE7"
+                      },
+                      "padding": [
+                        12,
+                        18
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "jwhAL",
+                          "name": "r3c1",
+                          "width": 80,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "c9NTe",
+                              "fill": "$fg",
+                              "content": "05/04/26",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "4BOqx",
+                          "name": "r3c2",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "GVrQx",
+                              "fill": "$fg",
+                              "content": "PAGO PROVEEDOR PE",
+                              "fontFamily": "Manrope",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Izfda",
+                          "name": "r3c3",
+                          "width": 80,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "M6xrx",
+                              "fill": "#DC2626",
+                              "content": "S/ 2,340.90",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 11,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uSTCp",
+                          "name": "r3c4",
+                          "width": 80,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "DqE7e",
+                              "fill": "#8A8A8A",
+                              "content": "—",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "7yzPM",
+                      "name": "r4",
+                      "width": "fill_container",
+                      "fill": "#FAFAF7",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "#F0EDE7"
+                      },
+                      "padding": [
+                        12,
+                        18
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "s1oEI",
+                          "name": "r4c1",
+                          "width": 80,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "GhgVH",
+                              "fill": "$fg",
+                              "content": "08/04/26",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Drcww",
+                          "name": "r4c2",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "VtaIk",
+                              "fill": "$fg",
+                              "content": "ABONO COBRANZA",
+                              "fontFamily": "Manrope",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wvdSX",
+                          "name": "r4c3",
+                          "width": 80,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TRwUx",
+                              "fill": "#8A8A8A",
+                              "content": "—",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rA7qN",
+                          "name": "r4c4",
+                          "width": 80,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "8J2yY",
+                              "fill": "#1E8A4E",
+                              "content": "S/ 12,500.00",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 11,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TFsf9",
+                      "name": "r5",
+                      "width": "fill_container",
+                      "fill": "#FFFFFF",
+                      "padding": [
+                        12,
+                        18
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "cJjV2",
+                          "name": "r5c1",
+                          "width": 80,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "QOEsl",
+                              "fill": "$fg",
+                              "content": "10/04/26",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "lYVCB",
+                          "name": "r5c2",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "o19tG",
+                              "fill": "$fg",
+                              "content": "TRF TERCEROS BBVA",
+                              "fontFamily": "Manrope",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jYHo6",
+                          "name": "r5c3",
+                          "width": 80,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "zf2iA",
+                              "fill": "#DC2626",
+                              "content": "S/ 840.00",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 11,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "PbDNu",
+                          "name": "r5c4",
+                          "width": 80,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "C8xzW",
+                              "fill": "#8A8A8A",
+                              "content": "—",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "6pDn0",
+                      "name": "xlsFooter",
+                      "width": "fill_container",
+                      "fill": "#F2EFE9",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "top": 1
+                        },
+                        "fill": "$border-subtle"
+                      },
+                      "padding": [
+                        10,
+                        18
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "iLcbr",
+                          "fill": "#5C5C5C",
+                          "content": "287 transacciones procesadas",
+                          "fontFamily": "Manrope",
+                          "fontSize": 10,
+                          "fontWeight": "500",
+                          "letterSpacing": 0.8
+                        },
+                        {
+                          "type": "text",
+                          "id": "fBuk4",
+                          "fill": "#1E8A4E",
+                          "content": "100% reconciliado",
+                          "fontFamily": "Manrope",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 0.8
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "HoEZw",
+              "name": "features",
+              "width": "fill_container",
+              "stroke": {
+                "align": "inside",
+                "thickness": {
+                  "top": 1
+                },
+                "fill": "#2A2A2A"
+              },
+              "padding": [
+                24,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "anC5o",
+                  "name": "f1",
+                  "width": 300,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": [
+                    28,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "PqyhH",
+                      "fill": "$primary",
+                      "content": "01",
+                      "lineHeight": 1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 32,
+                      "fontWeight": "300",
+                      "fontStyle": "italic"
+                    },
+                    {
+                      "type": "text",
+                      "id": "1XHIT",
+                      "fill": "$fg-inverse",
+                      "content": "BCP y BBVA Perú soportados",
+                      "fontFamily": "Manrope",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "VU9p2",
+                      "fill": "#B8B8B8",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Lee todos los formatos de estado actuales — cuenta corriente, ahorros, negocios.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Manrope",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LzJiC",
+                  "name": "f2",
+                  "width": 300,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": [
+                    28,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "tYfbY",
+                      "fill": "$primary",
+                      "content": "02",
+                      "lineHeight": 1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 32,
+                      "fontWeight": "300",
+                      "fontStyle": "italic"
+                    },
+                    {
+                      "type": "text",
+                      "id": "lI6SC",
+                      "fill": "$fg-inverse",
+                      "content": "Columnas limpias desde el primer uso",
+                      "fontFamily": "Manrope",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Posxx",
+                      "fill": "#B8B8B8",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Fecha, descripción, cargo, abono, saldo, ITF. Sin celdas combinadas, sin basura.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Manrope",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "3GAcS",
+                  "name": "f3",
+                  "width": 300,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": [
+                    28,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mHkla",
+                      "fill": "$primary",
+                      "content": "03",
+                      "lineHeight": 1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 32,
+                      "fontWeight": "300",
+                      "fontStyle": "italic"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EanEY",
+                      "fill": "$fg-inverse",
+                      "content": "Listo para conciliar",
+                      "fontFamily": "Manrope",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "dHvZt",
+                      "fill": "#B8B8B8",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "El Excel sale con estructura que tu sistema contable ya entiende. Copiar, pegar, listo.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Manrope",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "oCL6q",
+                  "name": "f4",
+                  "width": 300,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": [
+                    28,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "sKOs5",
+                      "fill": "$primary",
+                      "content": "04",
+                      "lineHeight": 1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 32,
+                      "fontWeight": "300",
+                      "fontStyle": "italic"
+                    },
+                    {
+                      "type": "text",
+                      "id": "TLwIc",
+                      "fill": "$fg-inverse",
+                      "content": "Tus datos no salen de Perú",
+                      "fontFamily": "Manrope",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "XmSfH",
+                      "fill": "#B8B8B8",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Procesamiento local, sin subir a servidores externos. Privado por diseño.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Manrope",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "22xoV",
+          "name": "Servicios",
+          "width": "fill_container",
+          "fill": "$bg",
+          "layout": "vertical",
+          "gap": 56,
+          "padding": [
+            120,
+            56
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "Gxlct",
+              "name": "svHead",
+              "width": "fill_container",
+              "gap": 40,
+              "justifyContent": "space_between",
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "HhazN",
+                  "name": "svLeft",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "J0K6b",
+                      "name": "svLabel",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "WK5pV",
+                          "fill": "$primary",
+                          "width": 32,
+                          "height": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "Qisj0",
+                          "fill": "$fg",
+                          "content": "04 / SOFTWARE A MEDIDA",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "500",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pZXtY",
+                      "name": "svTitle",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "mBbk0",
+                          "fill": "$fg",
+                          "content": "Si tu empresa lo hace a mano,",
+                          "lineHeight": 1.05,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 56,
+                          "fontWeight": "normal",
+                          "letterSpacing": -1.5
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vb3qE",
+                          "name": "svTitleLine2",
+                          "gap": 18,
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "2XjiC",
+                              "fill": "$fg",
+                              "content": "nosotros lo",
+                              "lineHeight": 1.05,
+                              "fontFamily": "Fraunces",
+                              "fontSize": 56,
+                              "fontWeight": "normal",
+                              "letterSpacing": -1.5
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Im4WO",
+                              "name": "svItalic",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "rkkuF",
+                                  "fill": "$primary",
+                                  "content": "automatizamos.",
+                                  "lineHeight": 1.05,
+                                  "fontFamily": "Fraunces",
+                                  "fontSize": 56,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": -1.5,
+                                  "fontStyle": "italic"
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "Oro1I",
+                                  "fill": "$primary",
+                                  "width": "fill_container",
+                                  "height": 2
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "cMX7F",
+                  "name": "svRight",
+                  "width": 380,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "sewSX",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "No vendemos plantillas. Diseñamos y construimos software y agentes de IA específicos para tu operación. El resultado es tuyo, el código es tuyo, el proceso queda dentro de tu empresa.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Manrope",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "3oLJ1",
+              "name": "grid",
+              "width": "fill_container",
+              "stroke": {
+                "align": "inside",
+                "thickness": {
+                  "top": 1,
+                  "bottom": 1
+                },
+                "fill": "$border"
+              },
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Z4CHB",
+                  "name": "row1",
+                  "width": "fill_container",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "POLGu",
+                      "name": "c1",
+                      "width": "fill_container",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "right": 1
+                        },
+                        "fill": "$border"
+                      },
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 40,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "6sVXr",
+                          "name": "c1Head",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "rvigA",
+                              "name": "c1Num",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "3oKOF",
+                                  "fill": "$primary",
+                                  "content": "A.",
+                                  "fontFamily": "Fraunces",
+                                  "fontSize": 24,
+                                  "fontWeight": "normal",
+                                  "fontStyle": "italic"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "jI6U8",
+                                  "fill": "$fg",
+                                  "content": "AUTOMATIZACIÓN",
+                                  "fontFamily": "Manrope",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "letterSpacing": 1.5
+                                }
+                              ]
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "nUbxZ",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "arrow-up-right",
+                              "iconFontFamily": "lucide",
+                              "fill": "$fg"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "YReEI",
+                          "fill": "$fg",
+                          "content": "Procesos repetitivos",
+                          "lineHeight": 1.1,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 30,
+                          "fontWeight": "normal",
+                          "letterSpacing": -0.8
+                        },
+                        {
+                          "type": "text",
+                          "id": "0VcIt",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Scripts, bots y flujos que eliminan tareas manuales: cargas, descargas, envíos, clasificación de correos, actualización de hojas de cálculo, extracción de datos.",
+                          "lineHeight": 1.55,
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "biL7W",
+                      "name": "c2",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 40,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Hjf4t",
+                          "name": "c2Head",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "kohE4",
+                              "name": "c2Num",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "1eqqq",
+                                  "fill": "$primary",
+                                  "content": "B.",
+                                  "fontFamily": "Fraunces",
+                                  "fontSize": 24,
+                                  "fontWeight": "normal",
+                                  "fontStyle": "italic"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "DXEDN",
+                                  "fill": "$fg",
+                                  "content": "INTEGRACIONES",
+                                  "fontFamily": "Manrope",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "letterSpacing": 1.5
+                                }
+                              ]
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "JSAzx",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "arrow-up-right",
+                              "iconFontFamily": "lucide",
+                              "fill": "$fg"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "f39G8",
+                          "fill": "$fg",
+                          "content": "Sistemas que se hablan",
+                          "lineHeight": 1.1,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 30,
+                          "fontWeight": "normal",
+                          "letterSpacing": -0.8
+                        },
+                        {
+                          "type": "text",
+                          "id": "4GTh7",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Conectamos tu ERP, tu CRM, tu sistema contable, tus hojas de Google, tu banco y WhatsApp — para que los datos fluyan solos y dejes de copiar-pegar entre ventanas.",
+                          "lineHeight": 1.55,
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "3SKvB",
+                  "name": "row2",
+                  "width": "fill_container",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": {
+                      "top": 1
+                    },
+                    "fill": "$border"
+                  },
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "WqxbW",
+                      "name": "c3",
+                      "width": "fill_container",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "right": 1
+                        },
+                        "fill": "$border"
+                      },
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 40,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "0jJjA",
+                          "name": "c3Head",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "vmYrM",
+                              "name": "c3Num",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ZlylC",
+                                  "fill": "$primary",
+                                  "content": "C.",
+                                  "fontFamily": "Fraunces",
+                                  "fontSize": 24,
+                                  "fontWeight": "normal",
+                                  "fontStyle": "italic"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "el7DM",
+                                  "fill": "$fg",
+                                  "content": "DASHBOARDS",
+                                  "fontFamily": "Manrope",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "letterSpacing": 1.5
+                                }
+                              ]
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "t2akp",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "arrow-up-right",
+                              "iconFontFamily": "lucide",
+                              "fill": "$fg"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "0eh4B",
+                          "fill": "$fg",
+                          "content": "Ver lo que pasa, cuando pasa",
+                          "lineHeight": 1.1,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 30,
+                          "fontWeight": "normal",
+                          "letterSpacing": -0.8
+                        },
+                        {
+                          "type": "text",
+                          "id": "pcbjL",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Paneles internos con tus datos reales — ventas, operaciones, cobranzas, KPIs. Actualización en vivo. Sin Excel, sin parches, hecho para tu equipo.",
+                          "lineHeight": 1.55,
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kvCZN",
+                      "name": "c4",
+                      "clip": true,
+                      "width": "fill_container",
+                      "fill": "$fg",
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 40,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "30BFz",
+                          "name": "c4Head",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "o5g1t",
+                              "name": "c4Num",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Z6c16",
+                                  "fill": "$primary",
+                                  "content": "D.",
+                                  "fontFamily": "Fraunces",
+                                  "fontSize": 24,
+                                  "fontWeight": "normal",
+                                  "fontStyle": "italic"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Ol9d9",
+                                  "fill": "$fg-inverse",
+                                  "content": "AGENTES DE IA",
+                                  "fontFamily": "Manrope",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "letterSpacing": 1.5
+                                }
+                              ]
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "7fE1a",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "arrow-up-right",
+                              "iconFontFamily": "lucide",
+                              "fill": "$fg-inverse"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "b7cfN",
+                          "fill": "$fg-inverse",
+                          "content": "Como un empleado que nunca duerme",
+                          "lineHeight": 1.1,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 30,
+                          "fontWeight": "normal",
+                          "letterSpacing": -0.8
+                        },
+                        {
+                          "type": "text",
+                          "id": "Dq8lW",
+                          "fill": "#B8B8B8",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Agentes que leen documentos, responden consultas, redactan correos, clasifican casos y ejecutan acciones — entrenados con tu contexto, no con ChatGPT genérico.",
+                          "lineHeight": 1.55,
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "e3HaA",
+          "name": "AgentesIA",
+          "width": "fill_container",
+          "fill": "$bg-alt",
+          "layout": "vertical",
+          "gap": 72,
+          "padding": [
+            120,
+            56
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "KFHlz",
+              "name": "agHead",
+              "width": "fill_container",
+              "gap": 40,
+              "justifyContent": "space_between",
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "vle77",
+                  "name": "agLeft",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tjOiN",
+                      "name": "agLabel",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "iKQwO",
+                          "width": 14,
+                          "height": 14,
+                          "iconFontName": "sparkles",
+                          "iconFontFamily": "lucide",
+                          "fill": "$primary"
+                        },
+                        {
+                          "type": "text",
+                          "id": "FTOZC",
+                          "fill": "$fg",
+                          "content": "05 / AGENTES IA",
+                          "fontFamily": "Manrope",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "vfeHj",
+                      "fill": "$fg",
+                      "content": "Agentes IA que",
+                      "lineHeight": 1.02,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 64,
+                      "letterSpacing": -1.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "X2p4e",
+                      "fill": "$fg",
+                      "content": "trabajan por ti.",
+                      "lineHeight": 1.02,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 64,
+                      "letterSpacing": -1.8
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "5abtu",
+                  "name": "agRight",
+                  "width": 300,
+                  "layout": "vertical",
+                  "padding": [
+                    0,
+                    0,
+                    16,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "J1jpv",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "SenelStudio usa IA para automatizar procesos manuales y ayudar a tu empresa a crecer más rápido y más inteligente.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Manrope",
+                      "fontSize": 14
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "VacYk",
+              "name": "CardsRow",
+              "width": "fill_container",
+              "height": 480,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "uamb3",
+                  "x": 0,
+                  "y": 0,
+                  "name": "card1",
+                  "width": 320,
+                  "height": 420,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": "$radius-lg",
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#0A14301A",
+                    "offset": {
+                      "x": 0,
+                      "y": 4
+                    },
+                    "blur": 20,
+                    "spread": -2
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    32,
+                    28
+                  ],
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "foBnl",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "chart-bar",
+                      "iconFontFamily": "lucide",
+                      "fill": "$primary"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Q91YP",
+                      "width": "fill_container",
+                      "height": 48
+                    },
+                    {
+                      "type": "text",
+                      "id": "UgXQ1",
+                      "fill": "$fg",
+                      "content": "Análisis &",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 26,
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "YEvPY",
+                      "fill": "$fg",
+                      "content": "reportería.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 26,
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "frame",
+                      "id": "IaWrQ",
+                      "width": "fill_container",
+                      "height": 48
+                    },
+                    {
+                      "type": "text",
+                      "id": "6hW3L",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Transformamos datos crudos en insights accionables. Paneles, reportes automáticos, KPIs en vivo.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Manrope",
+                      "fontSize": 13
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CklXD",
+                  "x": 336,
+                  "y": 0,
+                  "name": "card2",
+                  "width": 320,
+                  "height": 420,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": "$radius-lg",
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#0A14301A",
+                    "offset": {
+                      "x": 0,
+                      "y": 4
+                    },
+                    "blur": 20,
+                    "spread": -2
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    32,
+                    28
+                  ],
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "kQDrX",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "file-text",
+                      "iconFontFamily": "lucide",
+                      "fill": "$primary"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XOVjn",
+                      "width": "fill_container",
+                      "height": 48
+                    },
+                    {
+                      "type": "text",
+                      "id": "bhI6T",
+                      "fill": "$fg",
+                      "content": "Documentos",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 26,
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "p2mMZ",
+                      "fill": "$fg",
+                      "content": "inteligentes.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 26,
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "frame",
+                      "id": "0gBws",
+                      "width": "fill_container",
+                      "height": 48
+                    },
+                    {
+                      "type": "text",
+                      "id": "0eKQn",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Lee, clasifica y extrae datos de PDFs, correos o imágenes automáticamente. Cuenta Clara es uno de ellos.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Manrope",
+                      "fontSize": 13
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HnfSz",
+                  "x": 672,
+                  "y": 0,
+                  "name": "card3",
+                  "width": 320,
+                  "height": 420,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 135,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#5B8EF0",
+                        "position": 0
+                      },
+                      {
+                        "color": "#2E6BE6",
+                        "position": 0.5
+                      },
+                      {
+                        "color": "#1A3D8A",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "cornerRadius": "$radius-lg",
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#2E6BE655",
+                    "offset": {
+                      "x": 0,
+                      "y": 8
+                    },
+                    "blur": 28,
+                    "spread": -2
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    32,
+                    28
+                  ],
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "vygTz",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "sparkles",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MMTqs",
+                      "width": "fill_container",
+                      "height": 48
+                    },
+                    {
+                      "type": "text",
+                      "id": "ekf7v",
+                      "fill": "$fg-inverse",
+                      "content": "Consultoría IA",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 26,
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "D68bL",
+                      "fill": "$fg-inverse",
+                      "content": "a medida.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 26,
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xjKKf",
+                      "width": "fill_container",
+                      "height": 48
+                    },
+                    {
+                      "type": "text",
+                      "id": "PkQ1Q",
+                      "fill": "#FFFFFFCC",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Diseñamos el agente que tu operación específica necesita — no soluciones empaquetadas.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Manrope",
+                      "fontSize": 13
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "soXV6",
+                  "x": 1008,
+                  "y": 0,
+                  "name": "card4",
+                  "width": 320,
+                  "height": 420,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": "$radius-lg",
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#0A14301A",
+                    "offset": {
+                      "x": 0,
+                      "y": 4
+                    },
+                    "blur": 20,
+                    "spread": -2
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    32,
+                    28
+                  ],
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "mILBP",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "message-circle",
+                      "iconFontFamily": "lucide",
+                      "fill": "$primary"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zScNC",
+                      "width": "fill_container",
+                      "height": 48
+                    },
+                    {
+                      "type": "text",
+                      "id": "rFM73",
+                      "fill": "$fg",
+                      "content": "Chatbots",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 26,
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "83DxA",
+                      "fill": "$fg",
+                      "content": "inteligentes.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 26,
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mD6lS",
+                      "width": "fill_container",
+                      "height": 48
+                    },
+                    {
+                      "type": "text",
+                      "id": "eLnh1",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Atención 24/7 entrenada con tu tono, tu producto y tu contexto. Sin respuestas genéricas de ChatGPT.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Manrope",
+                      "fontSize": 13
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "6A00Y",
+          "name": "Proceso",
+          "width": "fill_container",
+          "fill": "$bg-alt",
+          "layout": "vertical",
+          "gap": 64,
+          "padding": [
+            120,
+            56
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "zLakr",
+              "name": "pHead",
+              "width": "fill_container",
+              "gap": 40,
+              "justifyContent": "space_between",
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "a8VPT",
+                  "name": "pLeft",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "74VXf",
+                      "name": "pLabel",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "HKWsj",
+                          "fill": "$primary",
+                          "width": 32,
+                          "height": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "QCm8m",
+                          "fill": "$fg",
+                          "content": "05 / CÓMO TRABAJAMOS",
+                          "fontFamily": "Manrope",
+                          "fontSize": 12,
+                          "fontWeight": "500",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "T3UZH",
+                      "fill": "$fg",
+                      "content": "Tres conversaciones.",
+                      "lineHeight": 1.05,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 56,
+                      "fontWeight": "normal",
+                      "letterSpacing": -1.5
+                    },
+                    {
+                      "type": "frame",
+                      "id": "gLp01",
+                      "name": "pItalic",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "pvFmg",
+                          "fill": "$primary",
+                          "content": "Cero vueltas.",
+                          "lineHeight": 1.05,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 56,
+                          "fontWeight": "normal",
+                          "letterSpacing": -1.5,
+                          "fontStyle": "italic"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "UItN6",
+                          "fill": "$primary",
+                          "width": "fill_container",
+                          "height": 2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XC0dc",
+                  "name": "pRight",
+                  "width": 380,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "KNieO",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "No hay formularios eternos ni reuniones de descubrimiento de 4 horas. Hablamos directo con quien va a escribir el código, y el proyecto arranca la misma semana.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Manrope",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Et6TA",
+              "name": "pSteps",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Vknnr",
+                  "name": "st1",
+                  "width": "fill_container",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": {
+                      "right": 1
+                    },
+                    "fill": "$border-subtle"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": [
+                    32,
+                    32,
+                    32,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WuKEQ",
+                      "fill": "$fg",
+                      "content": "01",
+                      "lineHeight": 1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 72,
+                      "fontWeight": "300",
+                      "letterSpacing": -2
+                    },
+                    {
+                      "type": "text",
+                      "id": "oTRVs",
+                      "fill": "$fg",
+                      "content": "Conversamos",
+                      "fontFamily": "Manrope",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "KhedY",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Una llamada de 45 min. Nos cuentas qué proceso te duele. Salimos con una propuesta clara: alcance, plazo, costo.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "8wzm7",
+                      "fill": "$primary",
+                      "content": "— DÍA 1",
+                      "fontFamily": "Manrope",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hIdTU",
+                  "name": "st2",
+                  "width": "fill_container",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": {
+                      "right": 1
+                    },
+                    "fill": "$border-subtle"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "HevsC",
+                      "fill": "$fg",
+                      "content": "02",
+                      "lineHeight": 1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 72,
+                      "fontWeight": "300",
+                      "letterSpacing": -2
+                    },
+                    {
+                      "type": "text",
+                      "id": "mOWWF",
+                      "fill": "$fg",
+                      "content": "Construimos",
+                      "fontFamily": "Manrope",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ELVbe",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "En 2 semanas tienes un prototipo funcionando en tus manos. No slides, no PPT. Producto real que puedes usar, criticar y pedir que cambiemos.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AFpiA",
+                      "fill": "$primary",
+                      "content": "— 2 SEMANAS",
+                      "fontFamily": "Manrope",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FiEiK",
+                  "name": "st3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": [
+                    32,
+                    0,
+                    32,
+                    32
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qSdY1",
+                      "fill": "$fg",
+                      "content": "03",
+                      "lineHeight": 1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 72,
+                      "fontWeight": "300",
+                      "letterSpacing": -2
+                    },
+                    {
+                      "type": "text",
+                      "id": "M1If9",
+                      "fill": "$fg",
+                      "content": "Entregamos",
+                      "fontFamily": "Manrope",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "1zMoC",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Te dejamos el código, la documentación y un mes de acompañamiento incluido. Lo que construimos es tuyo — sin candados, sin mensualidades obligatorias.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Manrope",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UdG6e",
+                      "fill": "$primary",
+                      "content": "— LLAVE EN MANO",
+                      "fontFamily": "Manrope",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "o0kmI",
+          "name": "FinalCTA",
+          "clip": true,
+          "width": "fill_container",
+          "fill": "$bg-dark",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            140,
+            56
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "qarNf",
+              "name": "ctaLabel",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "zyGqF",
+                  "fill": "$primary",
+                  "width": 32,
+                  "height": 1
+                },
+                {
+                  "type": "text",
+                  "id": "NTOIf",
+                  "fill": "$fg-inverse",
+                  "content": "EMPECEMOS",
+                  "fontFamily": "Manrope",
+                  "fontSize": 12,
+                  "fontWeight": "500",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "rectangle",
+                  "id": "COzj8",
+                  "fill": "$primary",
+                  "width": 32,
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "PinXQ",
+              "name": "ctaHead",
+              "width": 1000,
+              "layout": "vertical",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "nR2Bm",
+                  "fill": "$fg-inverse",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "¿Qué es lo que tu",
+                  "lineHeight": 1,
+                  "textAlign": "center",
+                  "fontFamily": "Fraunces",
+                  "fontSize": 96,
+                  "fontWeight": "normal",
+                  "letterSpacing": -3
+                },
+                {
+                  "type": "frame",
+                  "id": "gAVhB",
+                  "name": "ctaLine2",
+                  "gap": 18,
+                  "justifyContent": "center",
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "vztDS",
+                      "fill": "$fg-inverse",
+                      "content": "equipo sigue haciendo",
+                      "lineHeight": 1,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 96,
+                      "fontWeight": "normal",
+                      "letterSpacing": -3
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Zmn3Q",
+                      "name": "ctaItalicWord",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "7L8HV",
+                          "fill": "$primary",
+                          "content": "a mano?",
+                          "lineHeight": 1,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 96,
+                          "fontWeight": "normal",
+                          "letterSpacing": -3,
+                          "fontStyle": "italic"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "1nS74",
+                          "fill": "$primary",
+                          "width": "fill_container",
+                          "height": 4
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "uIHZG",
+              "fill": "#B8B8B8",
+              "textGrowth": "fixed-width",
+              "width": 640,
+              "content": "Agenda una llamada de 45 minutos. Sin compromiso, sin vendedor, sin jerga. Solo tú contándonos qué proceso te duele — y nosotros diciéndote honestamente si podemos resolverlo o no.",
+              "lineHeight": 1.55,
+              "textAlign": "center",
+              "fontFamily": "Manrope",
+              "fontSize": 17,
+              "fontWeight": "normal",
+              "letterSpacing": -0.1
+            },
+            {
+              "type": "frame",
+              "id": "Jw0P6",
+              "name": "ctaButtons",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ci9ZM",
+                  "name": "ctaBtnPrimary",
+                  "fill": "$primary",
+                  "cornerRadius": "$radius-pill",
+                  "gap": 12,
+                  "padding": [
+                    18,
+                    32
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Cyhed",
+                      "fill": "$fg-inverse",
+                      "content": "Agenda una reunión",
+                      "fontFamily": "Manrope",
+                      "fontSize": 16,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "QNpVo",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "arrow-up-right",
+                      "iconFontFamily": "lucide",
+                      "fill": "$fg-inverse"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pUuUc",
+                  "name": "ctaBtnGhost",
+                  "fill": "#00000000",
+                  "cornerRadius": "$radius-pill",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#FAFAF733"
+                  },
+                  "gap": 12,
+                  "padding": [
+                    18,
+                    32
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "01YYI",
+                      "fill": "$fg-inverse",
+                      "content": "Escríbenos por WhatsApp",
+                      "fontFamily": "Manrope",
+                      "fontSize": 16,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "0GkQs",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "message-circle",
+                      "iconFontFamily": "lucide",
+                      "fill": "$fg-inverse"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Fh6bI",
+          "name": "Footer",
+          "clip": true,
+          "width": "fill_container",
+          "fill": "$bg-dark",
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "top": 1
+            },
+            "fill": "#2A2A2A"
+          },
+          "layout": "vertical",
+          "gap": 64,
+          "padding": [
+            96,
+            56,
+            32,
+            56
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "WUbeW",
+              "name": "FooterHeadline",
+              "width": "fill_container",
+              "height": 420,
+              "layout": "vertical",
+              "gap": 40,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "gP1uk",
+                  "name": "eyebrowFooter",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "mnwcK",
+                      "fill": "$primary",
+                      "width": 32,
+                      "height": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "CxiM1",
+                      "fill": "$fg-inverse",
+                      "content": "¿HABLAMOS?",
+                      "fontFamily": "Manrope",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CcuNf",
+                  "name": "bigHead",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "i3AL5",
+                      "fill": "$fg-inverse",
+                      "content": "Empieza tu próximo",
+                      "lineHeight": 1.02,
+                      "fontFamily": "Fraunces",
+                      "fontSize": 72,
+                      "letterSpacing": -2.2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AvArz",
+                      "name": "lineBot",
+                      "gap": 20,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "J2oow",
+                          "fill": "$fg-inverse",
+                          "content": "proyecto con",
+                          "lineHeight": 1.02,
+                          "fontFamily": "Fraunces",
+                          "fontSize": 72,
+                          "letterSpacing": -2.2
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LVy2i",
+                          "name": "italicWrap",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "7UzwE",
+                              "fill": "$primary",
+                              "content": "nosotros.",
+                              "lineHeight": 1.02,
+                              "fontFamily": "Fraunces",
+                              "fontSize": 72,
+                              "letterSpacing": -2.2,
+                              "fontStyle": "italic"
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "9Q6Cm",
+                              "fill": "$primary",
+                              "width": "fill_container",
+                              "height": 3
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YUi8P",
+                  "name": "bigEmail",
+                  "gap": 16,
+                  "padding": [
+                    20,
+                    0,
+                    0,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "c6Ut5",
+                      "fill": "$fg-inverse",
+                      "content": "hola@senelstudio.com",
+                      "fontFamily": "Manrope",
+                      "fontSize": 32,
+                      "fontWeight": "500",
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nwv4G",
+                      "name": "emailArrow",
+                      "width": 56,
+                      "height": 56,
+                      "fill": "#FAFAF711",
+                      "cornerRadius": "$radius-pill",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "#FAFAF733"
+                      },
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "DvdMV",
+                          "width": 22,
+                          "height": 22,
+                          "iconFontName": "arrow-up-right",
+                          "iconFontFamily": "lucide",
+                          "fill": "$fg-inverse"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "OTdoG",
+              "name": "footTop",
+              "width": "fill_container",
+              "gap": 40,
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "DCRZ7",
+                  "name": "footLeft",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "GqoOc",
+                      "name": "FooterLogo",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "logo-senelstudio-reverse.png",
+                        "mode": "fit"
+                      },
+                      "width": 260,
+                      "height": 92
+                    },
+                    {
+                      "type": "text",
+                      "id": "ORX4n",
+                      "fill": "#8A8A8A",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Estudio de software e IA. Lima, Perú. Construyendo para empresas peruanas que quieren dejar de hacer a mano lo que puede automatizarse.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Manrope",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "M9vZL",
+                  "name": "footCols",
+                  "gap": 80,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "C8wLk",
+                      "name": "fc1",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CTXmO",
+                          "fill": "#8A8A8A",
+                          "content": "ESTUDIO",
+                          "fontFamily": "Manrope",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "letterSpacing": 1.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "8gBT2",
+                          "fill": "$fg-inverse",
+                          "content": "Nosotros",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "JQ23C",
+                          "fill": "$fg-inverse",
+                          "content": "Proceso",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "1H9n7",
+                          "fill": "$fg-inverse",
+                          "content": "Contacto",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "euodm",
+                      "name": "fc2",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RNBXC",
+                          "fill": "#8A8A8A",
+                          "content": "PRODUCTOS",
+                          "fontFamily": "Manrope",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "letterSpacing": 1.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "1sbsq",
+                          "fill": "$fg-inverse",
+                          "content": "Cuenta Clara",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "QAchT",
+                          "fill": "#8A8A8A",
+                          "content": "Próximamente",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "fontStyle": "italic"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "4Vgdh",
+                      "name": "fc3",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "xjv4r",
+                          "fill": "#8A8A8A",
+                          "content": "SERVICIOS",
+                          "fontFamily": "Manrope",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "letterSpacing": 1.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "y7u3W",
+                          "fill": "$fg-inverse",
+                          "content": "Automatización",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "uP7nR",
+                          "fill": "$fg-inverse",
+                          "content": "Integraciones",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "C209f",
+                          "fill": "$fg-inverse",
+                          "content": "Dashboards",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "r3MJw",
+                          "fill": "$fg-inverse",
+                          "content": "Agentes IA",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "btF5R",
+                      "name": "fc4",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "YFVE4",
+                          "fill": "#8A8A8A",
+                          "content": "CONTACTO",
+                          "fontFamily": "Manrope",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "letterSpacing": 1.5
+                        },
+                        {
+                          "type": "text",
+                          "id": "X0xTC",
+                          "fill": "$fg-inverse",
+                          "content": "hola@senelstudio.com",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ZqpkH",
+                          "fill": "$fg-inverse",
+                          "content": "+51 9XX XXX XXX",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "GEcfj",
+                          "fill": "$fg-inverse",
+                          "content": "Lima, Perú",
+                          "fontFamily": "Manrope",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "g4cs9",
+              "name": "footBottom",
+              "width": "fill_container",
+              "stroke": {
+                "align": "inside",
+                "thickness": {
+                  "top": 1
+                },
+                "fill": "#2A2A2A"
+              },
+              "padding": [
+                24,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "qfQEI",
+                  "fill": "#8A8A8A",
+                  "content": "© 2026 SenelStudio. Hecho en Lima, con café y cero jerga.",
+                  "fontFamily": "Manrope",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "QA9B2",
+                  "name": "Socials",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "RYOpb",
+                      "name": "s1",
+                      "width": 36,
+                      "height": 36,
+                      "fill": "#FAFAF711",
+                      "cornerRadius": "$radius-pill",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "#FAFAF722"
+                      },
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "Rd8Kc",
+                          "width": 15,
+                          "height": 15,
+                          "iconFontName": "linkedin",
+                          "iconFontFamily": "lucide",
+                          "fill": "$fg-inverse"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "DNjFe",
+                      "name": "s2",
+                      "width": 36,
+                      "height": 36,
+                      "fill": "#FAFAF711",
+                      "cornerRadius": "$radius-pill",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "#FAFAF722"
+                      },
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "XWDfl",
+                          "width": 15,
+                          "height": 15,
+                          "iconFontName": "instagram",
+                          "iconFontFamily": "lucide",
+                          "fill": "$fg-inverse"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "3C4dR",
+                      "name": "s3",
+                      "width": 36,
+                      "height": 36,
+                      "fill": "#FAFAF711",
+                      "cornerRadius": "$radius-pill",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "#FAFAF722"
+                      },
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "heGID",
+                          "width": 15,
+                          "height": 15,
+                          "iconFontName": "github",
+                          "iconFontFamily": "lucide",
+                          "fill": "$fg-inverse"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "1knUc",
+                  "name": "rightMeta",
+                  "gap": 28,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "CUaGD",
+                      "fill": "#8A8A8A",
+                      "content": "Privacidad",
+                      "fontFamily": "Manrope",
+                      "fontSize": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "kxGVD",
+                      "fill": "#8A8A8A",
+                      "content": "Términos",
+                      "fontFamily": "Manrope",
+                      "fontSize": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "yJeWI",
+                      "fill": "#8A8A8A",
+                      "content": "Made in Lima 🇵🇪",
+                      "fontFamily": "Manrope",
+                      "fontSize": 12
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Gjboq",
+      "x": 1520,
+      "y": 0,
+      "name": "v1/Button/Primary",
+      "reusable": true,
+      "fill": "$primary",
+      "cornerRadius": "$radius-pill",
+      "gap": 10,
+      "padding": [
+        14,
+        24
+      ],
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "text",
+          "id": "Po3n3",
+          "fill": "$fg-inverse",
+          "content": "Agenda una reunión",
+          "fontFamily": "$font-sans",
+          "fontSize": 15,
+          "fontWeight": "500",
+          "letterSpacing": -0.1
+        },
+        {
+          "type": "icon_font",
+          "id": "LjLns",
+          "width": 16,
+          "height": 16,
+          "iconFontName": "arrow-up-right",
+          "iconFontFamily": "lucide",
+          "fill": "$fg-inverse"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "smEi9",
+      "x": 1520,
+      "y": 80,
+      "name": "v1/Button/Ghost",
+      "reusable": true,
+      "fill": "#00000000",
+      "cornerRadius": "$radius-pill",
+      "stroke": {
+        "align": "inside",
+        "thickness": 1,
+        "fill": "#FAFAF744"
+      },
+      "gap": 10,
+      "padding": [
+        14,
+        24
+      ],
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "text",
+          "id": "tep09",
+          "fill": "$fg-inverse",
+          "content": "Ver Cuenta Clara",
+          "fontFamily": "$font-sans",
+          "fontSize": 15,
+          "fontWeight": "500",
+          "letterSpacing": -0.1
+        },
+        {
+          "type": "icon_font",
+          "id": "hUeVR",
+          "width": 16,
+          "height": 16,
+          "iconFontName": "arrow-right",
+          "iconFontFamily": "lucide",
+          "fill": "$fg-inverse"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "EgL77",
+      "x": 1520,
+      "y": 160,
+      "name": "v1/SectionLabel",
+      "reusable": true,
+      "gap": 10,
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "eM0Ua",
+          "fill": "$primary",
+          "width": 24,
+          "height": 1
+        },
+        {
+          "type": "text",
+          "id": "EQ0hG",
+          "fill": "$fg",
+          "content": "01 / SECCIÓN",
+          "fontFamily": "$font-sans",
+          "fontSize": 12,
+          "fontWeight": "500",
+          "letterSpacing": 1.5
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "accent": {
+      "type": "color",
+      "value": "#C9542C"
+    },
+    "bg": {
+      "type": "color",
+      "value": "#FAFAF7"
+    },
+    "bg-alt": {
+      "type": "color",
+      "value": "#F2EFE9"
+    },
+    "bg-dark": {
+      "type": "color",
+      "value": "#0A0A0A"
+    },
+    "border": {
+      "type": "color",
+      "value": "#0A0A0A"
+    },
+    "border-muted": {
+      "type": "color",
+      "value": "#E8E4DD"
+    },
+    "border-subtle": {
+      "type": "color",
+      "value": "#D9D4CC"
+    },
+    "fg": {
+      "type": "color",
+      "value": "#0A0A0A"
+    },
+    "fg-inverse": {
+      "type": "color",
+      "value": "#FAFAF7"
+    },
+    "fg-muted": {
+      "type": "color",
+      "value": "#5C5C5C"
+    },
+    "fg-subtle": {
+      "type": "color",
+      "value": "#8A8A8A"
+    },
+    "font-display": {
+      "type": "string",
+      "value": "Fraunces"
+    },
+    "font-mono": {
+      "type": "string",
+      "value": "JetBrains Mono"
+    },
+    "font-sans": {
+      "type": "string",
+      "value": "Manrope"
+    },
+    "primary": {
+      "type": "color",
+      "value": "#2E6BE6"
+    },
+    "primary-hover": {
+      "type": "color",
+      "value": "#2458BF"
+    },
+    "primary-soft": {
+      "type": "color",
+      "value": "#E6EEFC"
+    },
+    "radius-lg": {
+      "type": "number",
+      "value": 20
+    },
+    "radius-md": {
+      "type": "number",
+      "value": 10
+    },
+    "radius-none": {
+      "type": "number",
+      "value": 0
+    },
+    "radius-pill": {
+      "type": "number",
+      "value": 999
+    },
+    "radius-sm": {
+      "type": "number",
+      "value": 4
+    },
+    "space-1": {
+      "type": "number",
+      "value": 4
+    },
+    "space-10": {
+      "type": "number",
+      "value": 64
+    },
+    "space-12": {
+      "type": "number",
+      "value": 80
+    },
+    "space-16": {
+      "type": "number",
+      "value": 120
+    },
+    "space-2": {
+      "type": "number",
+      "value": 8
+    },
+    "space-3": {
+      "type": "number",
+      "value": 12
+    },
+    "space-4": {
+      "type": "number",
+      "value": 16
+    },
+    "space-5": {
+      "type": "number",
+      "value": 24
+    },
+    "space-6": {
+      "type": "number",
+      "value": 32
+    },
+    "space-7": {
+      "type": "number",
+      "value": 40
+    },
+    "space-8": {
+      "type": "number",
+      "value": 48
+    },
+    "success": {
+      "type": "color",
+      "value": "#1E8A4E"
+    }
+  }
+}
